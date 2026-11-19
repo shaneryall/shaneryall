@@ -1,4 +1,4 @@
-I build computer vision, multi-modal AI, and space systems for defence applications.
+Building AI and computer vision systems for high assurance defense applications.
 
 <!--
 **shaner306/shaner306** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
