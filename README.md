@@ -1,12 +1,23 @@
 # Shane Ryall
 
-I'm a Canadian AI researcher and engineer based in Ottawa. I build and evaluate machine learning systems, with a focus on computer vision and how models perform in practice.
+I'm an AI researcher and engineer based in Ottawa, Canada. My work spans artificial intelligence, computer vision, scientific computing, and the engineering of AI systems for defence and space applications.
 
-## Open-source projects
+My background is in scientific research and technical leadership within Canadian defence, where I've led the development of AI systems from research through operational deployment.
 
-- [Fayde](https://github.com/shaneryall/Fayde) is a verified astrometric plate solver for FITS images.
-- [Skytwin](https://github.com/shaneryall/SkyTwin) generates labelled synthetic imagery for testing computer vision software.
+## Open source
 
-## Research and writing
+- **[Fayde](https://github.com/shaneryall/Fayde)** — Astrometric plate solving and astronomical image processing.
+- **[SkyTwin](https://github.com/shaneryall/SkyTwin)** — Satellite imagery simulation for space situational awareness.
 
-I share my work at [shaneryall.com](https://shaneryall.com/) and keep a list of [selected publications](https://shaneryall.com/about/#publications) there. You can also find me on [ORCID](https://orcid.org/0009-0004-7275-2989) and [LinkedIn](https://www.linkedin.com/in/shane-ryall/).
+## Research interests
+
+- Applied artificial intelligence and computer vision
+- Open-weight models and inference systems
+- Astrometry and space situational awareness
+- Multisensor data fusion
+- Scientific computing
+- AI infrastructure and model assurance
+
+I publish technical articles, independent research, and engineering experiments at [shaneryall.com](https://shaneryall.com).
+
+[Website](https://shaneryall.com) · [ORCID](https://orcid.org/0009-0004-7275-2989)
